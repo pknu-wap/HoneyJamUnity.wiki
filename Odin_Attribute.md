@@ -1,3 +1,0 @@
-- [__Odin Inspector__](https://github.com/pknu-wap/HoneyJamUnity/wiki/Odin-Inspector)
-  - [__SerializedMonoBehaviour__](https://github.com/pknu-wap/HoneyJamUnity/wiki/Odin_SerializedMonoBehaviour)
-  - [__Attribute__](https://github.com/pknu-wap/HoneyJamUnity/wiki/Odin_Attribute) <<
